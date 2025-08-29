@@ -1,0 +1,132 @@
+/* 全局样式 */
+QWidget {
+    font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 12px;
+    color: #333333;
+}
+
+/* 主窗口样式 */
+QMainWindow {
+    background-color: #f8f9fa;
+}
+
+/* 按钮样式 */
+QPushButton {
+    background-color: #a6c7ff;
+    color: #333333;
+    border-radius: 16px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #84b5ff;
+}
+
+QPushButton:pressed {
+    background-color: #6da3ff;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #888888;
+}
+
+/* 标签样式 */
+QLabel {
+    padding: 5px;
+}
+
+/* 进度条样式 */
+QProgressBar {
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    text-align: center;
+    height: 25px;
+}
+
+QProgressBar::chunk {
+    background-color: #a6c7ff;
+    border-radius: 10px;
+}
+
+/* 列表样式 */
+QListWidget {
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    padding: 5px;
+}
+
+QListWidget::item {
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px 0px;
+}
+
+QListWidget::item:alternate {
+    background-color: #f0f0f0;
+}
+
+QListWidget::item:selected {
+    background-color: #d6e4ff;
+    color: #333333;
+}
+
+/* 滚动条样式 */
+QScrollBar:vertical {
+    border: none;
+    background: #f0f0f0;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #a6c7ff;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #f0f0f0;
+    height: 10px;
+    margin: 0px 0px 0px 0px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #a6c7ff;
+    min-width: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* 对话框样式 */
+QDialog {
+    background-color: #f8f9fa;
+}
+
+QMessageBox {
+    background-color: #f8f9fa;
+}
+
+/* 文件对话框样式 */
+QFileDialog {
+    background-color: #f8f9fa;
+}
+
+/* 标题样式 */
+QLabel#titleLabel {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+} 

@@ -1,0 +1,13 @@
+# WMF 转 SVG 转换器依赖包
+# 主要使用 Python 标准库，无需额外安装包
+
+# 如果需要更高级的 GUI 功能，可以考虑安装：
+# tkinter 已包含在 Python 标准库中
+# pathlib 已包含在 Python 标准库中
+# subprocess 已包含在 Python 标准库中
+# threading 已包含在 Python 标准库中
+# queue 已包含在 Python 标准库中
+
+# 可选：如果需要更现代的 GUI 框架
+# customtkinter>=5.0.0  # 现代化的 tkinter 主题
+# pillow>=9.0.0         # 图像处理支持 
